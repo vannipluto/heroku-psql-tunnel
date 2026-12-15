@@ -31,13 +31,13 @@ heroku plugins:uninstall heroku-psql-tunnel
 Installazione dal repository (sostituire l'URL con quello reale):
 
 ```bash
-heroku plugins:install https://github.com/ORG/heroku-psql-tunnel.git
+heroku plugins:install https://github.com/vannipluto/heroku-psql-tunnel.git
 ```
 
 Per sviluppo locale:
 
 ```bash
-git clone https://github.com/ORG/heroku-psql-tunnel.git
+git clone https://github.com/vannipluto/heroku-psql-tunnel.git
 cd heroku-psql-tunnel
 npm install
 heroku plugins:link .
