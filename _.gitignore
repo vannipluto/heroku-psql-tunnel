@@ -1,0 +1,24 @@
+# Dipendenze
+node_modules/
+
+# Log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Variabili d'ambiente e segreti (non committare MAI credenziali)
+.env
+.env.*
+*.pem
+*.key
+
+# File generati da oclif
+oclif.manifest.json
+*.tgz
+
+# Editor / sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
