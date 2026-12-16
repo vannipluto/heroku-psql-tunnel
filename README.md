@@ -28,7 +28,7 @@ Se è installata la vecchia versione, rimuoverla:
 heroku plugins:uninstall heroku-psql-tunnel
 ```
 
-Installazione dal repository (sostituire l'URL con quello reale):
+Installazione dal repository:
 
 ```bash
 heroku plugins:install https://github.com/vannipluto/heroku-psql-tunnel.git
